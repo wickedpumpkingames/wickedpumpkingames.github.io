@@ -136,3 +136,26 @@ body.dw .card p{color:#d3e2e4}
 @media (max-width:640px){.gamecard{grid-template-columns:72px 1fr;gap:14px}.gamecard img{width:72px;height:72px;border-radius:16px}.gamecard .go{grid-column:1/-1;justify-content:center}}
 @media (max-width:560px){.top nav .nm{display:none}}
 @media (max-width:430px){.top nav .wide{display:none}}   /* Terms stays in the footer on small phones */
+
+/* ---------- Cerberus: Hold the Gate (added Dec 15, 2026): the Underworld's ember colours on its pages ---------- */
+body.cb{--bg:#1a0908;--card:#2a0e0c;--card2:#3a1411;--line:rgba(255,138,58,.26);--gold:#ffb347;--gold2:#ffd27a;--link:#ffbf6b;--mute:#c9aaa2;--pumpkin:#ff5a1f;
+  background:#1a0908;background-image:radial-gradient(1100px 640px at 50% -8%,rgba(150,34,22,.42),transparent 64%),radial-gradient(900px 600px at -12% 42%,rgba(255,90,30,.08),transparent 60%)}
+body.cb .top{background:rgba(26,9,8,.88)}
+body.cb .card p{color:#ecd9d2}
+.cbhero{padding:14px 0 6px;text-align:center}
+.cbhero h1{margin:0 auto;max-width:640px}
+.cbhero h1 img{width:100%}
+.cbhero .tagline{margin-top:2px}
+.cbhero .pitch{color:#ecd9d2}
+.btn.fire{background:linear-gradient(180deg,#ff8a45,#de4a1c);color:#fff;box-shadow:0 4px 0 #7a2309,0 10px 24px rgba(0,0,0,.45);text-shadow:0 1px 0 rgba(90,20,5,.6)}
+.btn.fire:hover{color:#fff;filter:brightness(1.06)}
+.gamecard.cb{background:linear-gradient(135deg,#3a1411,#200a09 70%);border-color:rgba(255,138,58,.36)}
+.gamecard.cb:hover{border-color:rgba(255,138,58,.75)}
+.gamecard.cb img{box-shadow:0 0 0 2px rgba(255,138,58,.5)}
+.gamecard.cb strong{color:#ffb347}
+.gamecard.cb span{color:#ecd9d2}
+.gamecard.cb .go{color:#fff;background:linear-gradient(180deg,#ff8a45,#de4a1c);box-shadow:0 3px 0 #7a2309}
+.gamecard + .gamecard{margin-top:14px}
+@media (max-width:400px){.top .wrap{gap:8px}.brand img{width:34px;height:34px}.top nav{gap:0}.top nav a{font-size:13.5px;padding:6px 6px}}
+@media (max-width:880px){.brand span{display:none}.top nav .nm{display:none}}   /* four games in the menu: keep it on one line */
+@media (max-width:560px){.top nav .wide{display:none}}   /* Studio and Terms stay in the page and footer on phones */
