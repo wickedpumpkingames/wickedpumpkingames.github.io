@@ -159,3 +159,17 @@ body.cb .card p{color:#ecd9d2}
 @media (max-width:400px){.top .wrap{gap:8px}.brand img{width:34px;height:34px}.top nav{gap:0}.top nav a{font-size:13.5px;padding:6px 6px}}
 @media (max-width:880px){.brand span{display:none}.top nav .nm{display:none}}   /* four games in the menu: keep it on one line */
 @media (max-width:560px){.top nav .wide{display:none}}   /* Studio and Terms stay in the page and footer on phones */
+
+/* ---------- Can it be Booped (added Dec 26, 2026): the logo's blue and gold on its pages ---------- */
+body.bp{--bg:#0b1640;--card:#142463;--card2:#1b3180;--line:rgba(255,196,64,.28);--gold:#ffb52e;--gold2:#ffd66b;--link:#ffcf5c;--mute:#b4c2ec;--pumpkin:#ff8a1f;
+  background:#0b1640;background-image:radial-gradient(1100px 640px at 50% -10%,rgba(46,134,240,.42),transparent 64%),radial-gradient(900px 600px at 110% 40%,rgba(255,150,30,.07),transparent 60%)}
+body.bp .top{background:rgba(11,22,64,.88)}
+body.bp .card p,body.bp .card li{color:#dde5fb}
+body.bp .short{margin:0 0 26px;padding:16px 18px 4px;border:1px solid var(--line);border-radius:12px;background:rgba(8,16,50,.45)}
+body.bp .short h2{margin-top:0}
+body.bp .tbl{overflow-x:auto;margin:0 0 14px}
+body.bp table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5;color:#dde5fb}
+body.bp th,body.bp td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+body.bp th{color:var(--gold2)}
+body.bp td:first-child{white-space:nowrap}
+body.bp .doc a{overflow-wrap:anywhere}
